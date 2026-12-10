@@ -6,9 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./test/register.mjs --experimental-strip-types --test config/theme.test.ts lib/domain/*.test.ts"
   },
   "dependencies": {
+    "lucide-react": "^1.89.0",
+    "motion": "^15.0.2",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
