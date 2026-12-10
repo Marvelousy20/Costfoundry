@@ -4,18 +4,18 @@ import { Section } from "@/components/ui/section";
 const steps = [
   {
     n: "01",
-    title: "Send documents",
-    body: "Send the contractor’s quote and the drawings you already have. An itemised breakdown is useful if it exists. Missing sheets do not block the request; they can be asked for under the same reference. Uploading does not start a charge.",
+    title: "Send the documents",
+    body: "Send the contractor’s quotation and the drawings you have. A breakdown or, if work has started, recent cost records are useful. Missing sheets do not block the request. Uploading does not start a charge, and files are not stored in your browser.",
   },
   {
     n: "02",
-    title: "Approve scope and fee",
-    body: "The documents are checked first. You then receive a proposal that names the drawing and quote versions, what is included, what is outside the review, the fee, and the turnaround for that request. There is no published fee. Payment happens only after you accept that version. A pending payment is not a completed payment.",
+    title: "Accept a proposal",
+    body: "The documents are checked, and you receive a proposal for that request: the versions under review, what is included, what is outside it, the fee, and the turnaround. There is no price list on this site. You pay only if you accept that version. A pending payment is not a completed payment.",
   },
   {
     n: "03",
-    title: "Receive the report",
-    body: "A quantity surveyor reviews the agreed documents and signs the report before it is released. You get a written decision, the findings, the assumptions, and questions you can send to the contractor without forwarding the whole budget.",
+    title: "Receive a reviewed report",
+    body: "A quantity surveyor reviews the agreed documents before the report is released. You get the findings, the assumptions, and questions you can send to the contractor. The website does not turn an upload into an automatic estimate.",
   },
 ];
 
@@ -23,10 +23,10 @@ export function HowItWorks() {
   return (
     <Section
       id="how-it-works"
-      index="03"
+      index="04"
       kicker="How it works"
       tone="limestone"
-      title="Three steps. The fee is proposed after the documents are read."
+      title="Three steps. The report follows a quantity surveyor’s review."
     >
       <Stagger className="border-t border-[var(--border)]">
         {steps.map((step) => (

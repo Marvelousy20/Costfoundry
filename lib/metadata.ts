@@ -26,5 +26,10 @@ export function pageMetadata({
       locale: "en_NG",
       type: "website",
     },
+    twitter: {
+      card: "summary",
+      title,
+      description,
+    },
   };
 }

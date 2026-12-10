@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Sample report",
   description:
-    "A fictional quantity surveyor’s report for a four-bedroom home in Ibadan, with the quoted total, allowance range, findings, and contractor questions.",
+    "An illustrative quantity surveyor’s report for a four-bedroom home in Ibadan: quoted total, allowance range, findings, and questions for the contractor.",
   path: "/sample-report",
 });
 
@@ -101,8 +101,8 @@ export default function SampleReportPage() {
         </section>
 
         <div className="no-print mt-10">
-          <Button href="/start" withArrow>
-            Get my quote reviewed
+            <Button href="/start" withArrow>
+            Submit documents
           </Button>
         </div>
       </div>

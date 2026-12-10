@@ -3,26 +3,26 @@ import { TextLink } from "@/components/ui/text-link";
 
 const rows = [
   {
-    label: "What you can read now",
-    value: "A fictional sample report for a four-bedroom home in Ibadan. It is the launch proof of the deliverable, not a client story.",
+    label: "Homeowners",
+    value: "People planning or building a house who need a quotation explained before they commit to it.",
   },
   {
-    label: "What the review is",
-    value: "A quantity surveyor checks an agreed quote against agreed drawings and writes the findings, assumptions, and contractor questions. Nothing on the public site is an automatic estimate.",
+    label: "Nigerians abroad",
+    value: "Owners managing a residential project from another country, working from the documents they can send.",
   },
   {
     label: "What is confirmed per request",
-    value: "The named reviewer, the service area, the fee, and the turnaround are stated in the proposal. They are not published as a standing list.",
+    value: "The reviewer, the fee, and the turnaround are named in the proposal. The sample house is set in Ibadan so the figures can be checked. That setting is not a service-area list.",
   },
 ];
 
 export function Coverage() {
   return (
-    <Section index="06" kicker="Review" tone="white" title="A person checks the documents. The sample is not a testimonial.">
+    <Section index="07" kicker="Who it is for" tone="white" title="A review for the person paying for the house.">
       <div className="grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <p className="measure m-0">
-            Ibadan is the setting of the fictional sample. It is not a confirmed service area. No reviewer is named on this site, because none has been published.
+            The sample report is an illustration of the deliverable. It is not a client story, and nothing on this site is an automatic estimate.
           </p>
           <div className="mt-6">
             <TextLink href="/sample-report">Read the sample report</TextLink>

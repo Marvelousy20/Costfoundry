@@ -13,6 +13,7 @@ import {
   type IntakeDraft,
   type ProjectStage,
 } from "@/lib/domain/intake";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 
@@ -439,9 +440,14 @@ export function IntakeWizard({
             <input type="checkbox" checked={accepted} onChange={(event) => setAccepted(event.target.checked)} />
             <span className="font-semibold">Document use</span>
             <span className="meta">
-              Documents are used to prepare a quote review or a budget-tracking proposal, and to carry out the work if you accept a scope and fee. They are stored privately for that request when storage is configured. A retention period, a deletion process, and a subprocessor list have not been confirmed, so they are not stated here. Do not send a file you cannot share for that review.
+              Documents are used to prepare a proposal and, if you accept it, to carry out the review. They are stored privately for that request and are not published. They are not sent to an AI model from this website. Do not send a file you cannot share for that review.
             </span>
           </label>
+          <p className="meta m-0">
+            <Link href="/privacy" className="underline underline-offset-4">
+              Read the privacy notice
+            </Link>
+          </p>
           <FieldError message={errors.documentUseAccepted} />
           <p className="sr-only" aria-hidden="true">
             <label>

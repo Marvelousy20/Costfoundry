@@ -1,8 +1,8 @@
 # ScopeBuilt
 
-Working name for an independent construction quote review and budget tracking service for people building homes in Nigeria. ScopeBuilt is not presented as a registered trademark.
+Working name for a construction cost intelligence platform for people building homes in Nigeria. ScopeBuilt is not presented as a registered trademark. The public site does not describe the name as provisional.
 
-The public site explains a human-reviewed service. It is not an instant estimator, a contractor marketplace, or a guarantee of final cost. Sample figures are one fictional four-bedroom home in Ibadan and are shared by the home page, the sample report, and the budget explainer.
+The public site explains document review with a quantity surveyor responsible for the report. It is not an instant estimator, a contractor marketplace, or a guarantee of final cost. Uploaded files are not sent to an AI model. Sample figures are one illustrative four-bedroom home in Ibadan and are shared by the home page, the sample report, and the budget explainer.
 
 ## Scripts
 
@@ -19,16 +19,20 @@ npm run build
 | Route | Access | Status |
 |---|---|---|
 | `/` | Public | Live |
+| `/about` | Public | Live. No founders, statistics, or partnerships. |
+| `/contact` | Public | Live when private storage is on. Saves an enquiry. Does not send email. |
+| `/privacy`, `/terms` | Public | Live. They describe this application, not unset commercial policies. |
 | `/sample-report` | Public | Live. No sample PDF; the page prints. |
 | `/budget-tracking` | Public | Live explainer. Private monthly accounts are not built. |
 | `/start` | Public | Live intake. `?stage=underway` preselects an active build. |
 | `/request/confirmation` | Request reference | Live after a durable save. Noindex. Does not list files or email. |
 | `/staff/requests` | Server token | Minimal register. Noindex. |
+| `/staff/messages` | Server token | Saved contact-form enquiries. Noindex. |
 | `/staff/requests/[reference]` | Server token | Request detail and private file download. |
 
 ## What a submission does
 
-In development, a saved request is written under `.data/intake`, which is gitignored. The form says that this is development storage. Files are checked for type, signature, and the development size safeguard (PDF, JPEG, PNG, XLSX; 8 MB each; 10 files; 24 MB together). Those limits are not an approved document policy.
+In development, a saved request is written under `.data/intake`, and a contact enquiry under `.data/contact`. Both directories are gitignored. The public form says the files are saved privately with the request. It does not describe the site as a prototype. Files are checked for type, signature, and the size safeguard (PDF, JPEG, PNG, XLSX; 8 MB each; 10 files; 24 MB together). Those limits are still a technical safeguard, not an approved document policy.
 
 The same idempotency key returns the original reference. A changed payload with a used key is rejected. The form is kept when a save fails. Nothing is described as saved until the server has written it.
 
@@ -40,7 +44,7 @@ Outbound email is not sent. Payment is not collected. A proposal is not generate
 
 Set `STAFF_ACCESS_TOKEN` in the server environment, then open `/staff/requests`. The token is compared on the server and stored only as an httpOnly session cookie. Without the token, the page states that access is not configured.
 
-The register lists saved requests and downloads files. It does not triage findings, issue proposals, record payments, or sign reports.
+The register lists saved requests and downloads files. Contact messages are listed at `/staff/messages`. Neither page triages findings, issues proposals, records payments, or signs reports.
 
 ## Manual operating checklist
 
@@ -77,8 +81,22 @@ These are later phases or unapproved decisions. The interface does not pretend t
 - Reviewer extraction, sign-off workflow, and report PDF generation
 - Email delivery
 - PostgreSQL, object storage, malware scanning, and an approved retention policy
-- AI extraction. Uploaded files are not sent to a model.
+- AI extraction. Uploaded files are not sent to a model. Public copy says so.
+- Outbound email for contact replies and proposals
+- A published company email until `CONTACT_EMAIL` is set
 
 ## Owner decisions still open
 
-Final brand and domain, service area, reviewer and responsibilities, pricing, turnaround, handover scope, payment and refund rules, file formats and limits, retention and deletion, privacy copy, AI vendor, hosting, and payment provider.
+Do not publish these until they are decided. The public pages omit them rather than using a placeholder.
+
+- Official company email (`CONTACT_EMAIL`)
+- Final brand, domain, and whether the name is a registered mark
+- Service area, named reviewer, pricing, and turnaround
+- Governing law, dispute forum, and any liability cap
+- Cancellation and refund rules beyond “they are written in the accepted proposal”
+- File formats and size limits as an approved policy
+- Retention period, deletion operations, and who performs them
+- NDPC registration, a data protection officer, and a hosting country
+- Whether customer documents may later be sent to an AI provider, and on what training terms
+- A response-time commitment
+- Payment provider and production storage approval

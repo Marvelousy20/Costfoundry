@@ -8,7 +8,7 @@ import { sampleFindings, sampleProject } from "@/content/sample-project";
 export function ReportShowcase() {
   return (
     <Section
-      index="04"
+      index="05"
       kicker="Sample report"
       tone="forest"
       title="A quoted total, an allowance range, and one item still unpriced."

@@ -6,7 +6,7 @@ import { sampleBudget, sampleProject } from "@/content/sample-project";
 export function BudgetPreview() {
   return (
     <Section
-      index="05"
+      index="06"
       kicker="Already building?"
       tone="limestone"
       title="See what you’ve paid and what it could cost to finish."
@@ -14,7 +14,7 @@ export function BudgetPreview() {
       <div className="grid items-start gap-10 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <p className="measure m-0 text-[1.08rem]">
-            Once work has started, monthly tracking keeps a fixed baseline and shows paid costs, unpaid commitments, and work that is still to be commissioned. The same fictional {sampleProject.place} house is used here so the numbers can be checked against the sample report.
+            Once work has started, tracking keeps a fixed baseline and shows paid costs, unpaid commitments, and work that is still to be commissioned. The same illustrative {sampleProject.place} house is used here so the numbers can be checked against the sample report.
           </p>
           <p className="meta mt-4">{sampleBudget.label}. {sampleBudget.asOf}</p>
           <div className="mt-6">

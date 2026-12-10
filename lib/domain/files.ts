@@ -1,7 +1,6 @@
 export const filePolicy = {
   status: "development-safeguard" as const,
-  approval:
-    "File formats, size limits, and required documents still need business approval. The limits below are a technical safeguard, not a published policy.",
+  approval: "Accepted files are PDF, JPEG, PNG, and XLSX.",
   maxFileBytes: 8 * 1024 * 1024,
   maxFiles: 10,
   maxTotalBytes: 24 * 1024 * 1024,

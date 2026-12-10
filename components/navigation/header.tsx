@@ -25,7 +25,7 @@ export function Header() {
           <Mark />
           {site.name}
         </Link>
-        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Primary" className="hidden max-w-[68%] flex-wrap items-center justify-end gap-x-5 gap-y-2 lg:flex">
           {navigation.map((item) => (
             <Link key={item.href} href={item.href} className="text-[0.95rem] no-underline">
               {item.label}
@@ -37,7 +37,7 @@ export function Header() {
         </nav>
         <button
           type="button"
-          className="button button-secondary lg:hidden"
+          className="button button-secondary nav-toggle"
           aria-haspopup="dialog"
           aria-expanded={open}
           onClick={() => setOpen(true)}

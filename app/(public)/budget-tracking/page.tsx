@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Budget tracking",
   description:
-    "How monthly construction budget tracking works, using the fictional Ibadan sample: baseline, paid costs, unpaid commitments, and work still to commission.",
+    "How construction budget tracking stays consistent: baseline, paid costs, unpaid commitments, and work still to commission, shown with an illustrative sample.",
   path: "/budget-tracking",
 });
 

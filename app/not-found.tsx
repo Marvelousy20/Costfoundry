@@ -10,7 +10,7 @@ export default function NotFound() {
         <div className="container max-w-3xl">
           <p className="eyebrow">404</p>
           <h1 className="section-title mt-3">This page is not on the site.</h1>
-          <p className="mt-4">The public pages are the home page, the sample report, budget tracking, and the review form.</p>
+          <p className="mt-4">Try the home page, the sample report, or the contact page.</p>
           <div className="mt-6">
             <Button href="/" variant="secondary">
               Back home

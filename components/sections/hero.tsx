@@ -2,13 +2,14 @@ import { CourtyardDiagram } from "@/components/effects/courtyard-diagram";
 import { Button } from "@/components/ui/button";
 import { StatusLabel } from "@/components/ui/status-label";
 import { TextLink } from "@/components/ui/text-link";
+import { primaryAction } from "@/content/navigation";
 import { heroQuestion, sampleFindings, sampleProject } from "@/content/sample-project";
 import { site } from "@/config/site";
 
 const steps = [
-  { n: "01", title: "Send documents", text: "The quote and the drawings you have." },
-  { n: "02", title: "Approve scope and fee", text: "A proposal follows the document check. You pay only if you accept it." },
-  { n: "03", title: "Receive the report", text: "Findings, assumptions, and questions for the contractor." },
+  { n: "01", title: "Send documents", text: "The quotation, the drawings, or the cost records you have." },
+  { n: "02", title: "Accept a proposal", text: "Scope, fee, and turnaround are set for that request. You pay only if you accept." },
+  { n: "03", title: "Read the report", text: "What is covered, what is unclear, and the questions for your contractor." },
 ];
 
 export function Hero() {
@@ -16,14 +17,12 @@ export function Hero() {
     <section className="section tone-limestone pt-10 md:pt-16">
       <div className="container grid gap-12 lg:grid-cols-12 lg:gap-8">
         <div className="min-w-0 lg:col-span-7">
-          <p className="eyebrow">{site.eyebrow}</p>
-          <h1 className="hero-title mt-4 mb-0">
-            Know what your contractor’s quote covers before you pay.
-          </h1>
+          <p className="eyebrow">{site.positioning}</p>
+          <h1 className="hero-title mt-4 mb-0">Know your costs. Build with confidence.</h1>
           <p className="measure mt-6 text-[1.125rem]">{site.description}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href="/start" withArrow>
-              Start a review
+            <Button href={primaryAction.href} withArrow>
+              {primaryAction.label}
             </Button>
             <Button href="/sample-report" variant="secondary">
               See sample report

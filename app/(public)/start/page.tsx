@@ -5,9 +5,9 @@ import { intakePersistenceMode } from "@/lib/server/intake-store";
 import { Suspense } from "react";
 
 export const metadata = pageMetadata({
-  title: "Start a review",
+  title: "Submit documents",
   description:
-    "Send a residential quote, drawings, or an active-build record. A proposal with scope, fee, and turnaround follows the document check.",
+    "Send a residential quotation, drawings, or records from a build that is already underway. A proposal follows once the documents have been checked.",
   path: "/start",
 });
 
@@ -18,10 +18,10 @@ export default function StartPage(props: {
     <section className="section tone-limestone">
       <div className="container grid gap-10 lg:grid-cols-12">
         <header className="lg:col-span-4">
-          <p className="eyebrow">Start a review</p>
-          <h1 className="section-title mt-3">Tell us what you have.</h1>
+          <p className="eyebrow">Submit documents</p>
+          <h1 className="section-title mt-3">Send the quotation, the drawings, or both.</h1>
           <p className="mt-4 text-[1.05rem]">
-            Three steps. Going back keeps what you typed. Files stay on this page until the server confirms they were saved, and they are not written to browser storage.
+            Three steps. Going back keeps what you typed. Files are sent when you submit, they are not written to browser storage, and a reference appears only after the server confirms the save.
           </p>
         </header>
         <div className="lg:col-span-8">
@@ -43,10 +43,8 @@ async function IntakeGate({
   const mode = intakePersistenceMode();
   const canSave = mode === "file";
   const storageLabel = canSave
-    ? process.env.NODE_ENV === "production"
-      ? "Private file storage is enabled on this server."
-      : "Development storage is on. A saved request is written to private local files for this environment. It is not a production filing system."
-    : "Saving is not available. Private storage has not been configured, so submitting will not store this request.";
+    ? "Files you send are saved privately with this request. They are not stored in this browser."
+    : "This form cannot save a request on this server. Nothing will be stored if you try to send it.";
 
   return (
     <IntakeWizard

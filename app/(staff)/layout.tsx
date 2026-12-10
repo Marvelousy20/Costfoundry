@@ -16,9 +16,11 @@ export default function StaffLayout({ children }: { children: ReactNode }) {
           <Link href="/staff/requests" className="wordmark">
             {site.name} register
           </Link>
-          <Link href="/" className="text-sm">
-            Public site
-          </Link>
+          <nav aria-label="Register" className="flex items-center gap-4 text-sm">
+            <Link href="/staff/requests">Requests</Link>
+            <Link href="/staff/messages">Enquiries</Link>
+            <Link href="/">Public site</Link>
+          </nav>
         </div>
       </header>
       <main id="main" className="section tone-limestone">

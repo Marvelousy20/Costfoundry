@@ -6,11 +6,11 @@ import { heroQuestion } from "@/content/sample-project";
 
 export function FindingExcerpt() {
   return (
-    <Section index="02" kicker="One useful finding" tone="white" title="A line can be listed and still be incomplete.">
+    <Section index="03" kicker="One useful finding" tone="white" title="A line can be listed and still be incomplete.">
       <Reveal>
         <div className="grid items-start gap-8 lg:grid-cols-12">
           <p className="meta lg:col-span-3">
-            Fictional excerpt
+            Illustrative excerpt
             <br />
             Source · {heroQuestion.source}
           </p>

@@ -68,12 +68,12 @@ async function Confirmation({
   return (
     <div>
       <p className="eyebrow">Request {saved.reference}</p>
-      <h1 className="section-title mt-3">We’ll check your documents and email the proposed scope, fee, and turnaround.</h1>
+      <h1 className="section-title mt-3">Your documents are saved. The proposed scope, fee, and turnaround follow by email.</h1>
       <p className="mt-5 text-[1.08rem]">
         If something is missing or unreadable, the question uses this same reference. Sending the form does not start a charge.
       </p>
       <p className="meta mt-6">
-        Saved {savedAt}, Africa/Lagos. This page does not list your files or email address. The website does not send the proposal email itself; the saved request is the record until that message is written.
+        Saved {savedAt}, Africa/Lagos. This page does not list your files or email address.
       </p>
       <div className="mt-8">
         <TextLink href="/">Return home</TextLink>

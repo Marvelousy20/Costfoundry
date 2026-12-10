@@ -30,12 +30,12 @@ function share(part: bigint, whole: bigint) {
 }
 
 export const sampleProject = {
-  label: "Fictional sample",
+  label: "Illustrative sample",
   place: "Ibadan",
   typology: "Four-bedroom home",
   disclaimer: "Not a client project. Not a price for any real building.",
   version: "Sample document v1",
-  quoteDate: "Not stated in the fictional excerpt.",
+  quoteDate: "Not stated in the sample excerpt.",
   drawings: "Drawing C-03 is the only drawing reference in the excerpt.",
   quoteTotal: sampleQuoteTotal,
   quoteTotalFull: formatKobo(sampleQuoteTotal),
@@ -55,16 +55,16 @@ export const sampleProject = {
   priceBasis:
     "The working range adds the quoted total to the combined allowance range. It is not a new measured estimate, and the excerpt gives no separate market-rate date.",
   assumptions: [
-    "The fictional quoted total is ₦38,600,000.",
+    "The sample quoted total is ₦38,600,000.",
     "Two incremental allowances together span ₦1,400,000 to ₦2,600,000. Their separate amounts are not stated.",
     "Unpriced work, including external drainage, is not entered as zero and is not inside the allowance range.",
     "If an allowance is later confirmed as already priced, it comes out of the range.",
     "The figures describe only the reviewed scope of this sample.",
   ],
   exclusions:
-    "Example only: statutory approvals and external utility connections are outside the scope of this fictional review. This is not a universal exclusion list.",
+    "Example only: statutory approvals and external utility connections are outside the scope of this sample review. This is not a universal exclusion list.",
   signOff:
-    "Reviewer sign-off: none. A named quantity surveyor is not shown, because this sample must not impersonate a reviewer.",
+    "This sample is unsigned. It is not the sign-off of a named quantity surveyor.",
 } as const;
 
 export const sampleFindings: SampleFinding[] = [
@@ -73,7 +73,7 @@ export const sampleFindings: SampleFinding[] = [
     title: "Roof structure",
     stage: "Structure",
     status: "included",
-    source: "Fictional sample quote. No line number is given in the excerpt, so none is shown.",
+    source: "Sample quote. No line number is given in the excerpt, so none is shown.",
     evidence:
       "The sample treats the roof structure as included in the quoted total. No incremental allowance is added for it.",
     question: null,
@@ -103,7 +103,7 @@ export const sampleFindings: SampleFinding[] = [
 ];
 
 export const sampleBudget = {
-  label: "Fictional sample update",
+  label: "Illustrative sample update",
   baseline: formatMillions(sampleBaseline),
   baselineFull: formatKobo(sampleBaseline),
   paid: formatMillions(forecast.paid),
@@ -118,7 +118,7 @@ export const sampleBudget = {
   remainingFull: formatKobo(forecast.remaining),
   variance: formatSignedMillions(forecast.variance),
   varianceFull: `+${formatKobo(forecast.variance)}`,
-  asOf: "No calendar date is given for this fictional update.",
+  asOf: "No calendar date is given for this sample update.",
   window: "₦1.2m approved window upgrade",
   windowNote:
     "The approved window upgrade of ₦1.2 million sits inside the ₦6.0 million unpaid commitments. It is not added again on top of the projected final cost.",
