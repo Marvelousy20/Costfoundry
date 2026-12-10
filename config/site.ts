@@ -1,6 +1,6 @@
 export const site = {
-  name: "ScopeBuilt",
-  nameStatus: "Working name. Not presented as a registered trademark.",
+  name: "quuantora",
+  nameStatus: "Public name.",
   positioning: "AI-powered construction intelligence. Build with clarity.",
   eyebrow: "AI-powered construction intelligence",
   description:
@@ -11,9 +11,12 @@ export const site = {
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-/** Public company email. Returns null until CONTACT_EMAIL is a real address. */
+export const officialEmail = "contact@quuantora.com";
+
+/** Public company email. CONTACT_EMAIL overrides the official address when it is valid. */
 export function contactEmail() {
-  const value = process.env.CONTACT_EMAIL?.trim() ?? "";
+  const override = process.env.CONTACT_EMAIL?.trim() ?? "";
+  const value = emailPattern.test(override) ? override : officialEmail;
   if (!emailPattern.test(value) || value.length > 200) return null;
   return value;
 }

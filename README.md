@@ -1,6 +1,6 @@
-# ScopeBuilt
+# quuantora
 
-Working name for a construction cost intelligence platform for people building homes in Nigeria. ScopeBuilt is not presented as a registered trademark. The public site does not describe the name as provisional.
+Construction cost intelligence platform for people building homes in Nigeria. The public name is quuantora. The contact address is contact@quuantora.com.
 
 The public site explains document review with a quantity surveyor responsible for the report. It is not an instant estimator, a contractor marketplace, or a guarantee of final cost. Uploaded files are not sent to an AI model. Sample figures are one illustrative four-bedroom home in Ibadan and are shared by the home page, the sample report, and the budget explainer.
 
@@ -79,18 +79,16 @@ These are later phases or unapproved decisions. The interface does not pretend t
 - Customer accounts, proposal acceptance, and payment webhooks
 - Customer report portal and private budget workspace
 - Reviewer extraction, sign-off workflow, and report PDF generation
-- Email delivery
+- Email delivery. The contact address is published, and enquiries are stored for that inbox. The application does not send the email itself.
 - PostgreSQL, object storage, malware scanning, and an approved retention policy
 - AI extraction. Uploaded files are not sent to a model. Public copy says so.
 - Outbound email for contact replies and proposals
-- A published company email until `CONTACT_EMAIL` is set
 
 ## Owner decisions still open
 
 Do not publish these until they are decided. The public pages omit them rather than using a placeholder.
 
-- Official company email (`CONTACT_EMAIL`)
-- Final brand, domain, and whether the name is a registered mark
+- Final domain, and whether the name is a registered mark
 - Service area, named reviewer, pricing, and turnaround
 - Governing law, dispute forum, and any liability cap
 - Cancellation and refund rules beyond “they are written in the accepted proposal”

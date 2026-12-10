@@ -14,7 +14,7 @@ export function tokenMatches(input: string, expected: string) {
 }
 
 function sessionValue(token: string) {
-  return createHash("sha256").update(`scopebuilt-staff-v1:${token}`).digest("base64url");
+  return createHash("sha256").update(`quuantora-staff-v1:${token}`).digest("base64url");
 }
 
 export async function isStaffSignedIn() {

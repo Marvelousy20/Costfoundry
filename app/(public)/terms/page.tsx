@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Terms of service",
   description:
-    "The scope of a ScopeBuilt review, your responsibilities, how cost figures should be read, and what this website does not do.",
+    "The scope of a quuantora review, your responsibilities, how cost figures should be read, and what this website does not do.",
   path: "/terms",
 });
 

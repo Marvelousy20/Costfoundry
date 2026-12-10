@@ -9,7 +9,7 @@ type Result =
   | { ok: true; reference: string }
   | { ok: false; formError: string; fieldErrors?: ContactErrors };
 
-export function ContactForm({ canSave }: { canSave: boolean }) {
+export function ContactForm({ canSave, destination }: { canSave: boolean; destination: string }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -69,7 +69,7 @@ export function ContactForm({ canSave }: { canSave: boolean }) {
         <p className="eyebrow">Enquiry {reference}</p>
         <h2 className="mt-3 text-3xl">Your enquiry has been received.</h2>
         <p className="mt-4">
-          Keep this reference. A reply will be sent to the email address you entered. This page does not promise how soon that reply will arrive, and it does not start a review or a charge.
+          It is held for {destination}. Keep this reference. A reply will be sent to the email address you entered. This page does not promise how soon that reply will arrive, and it does not start a review or a charge.
         </p>
         <p className="meta mt-4">If you want a quotation or an active build reviewed, send the documents from the review form.</p>
       </div>
@@ -82,6 +82,12 @@ export function ContactForm({ canSave }: { canSave: boolean }) {
         {status}
       </p>
       <h2 className="text-3xl">Send an enquiry</h2>
+      <p className="mt-2 mb-0">
+        To{" "}
+        <a className="underline underline-offset-4" href={`mailto:${destination}`}>
+          {destination}
+        </a>
+      </p>
       <p className="meta mt-2">
         {canSave
           ? "The enquiry is saved when this form confirms a reference. Nothing is sent before that."

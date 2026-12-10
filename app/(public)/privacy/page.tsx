@@ -8,7 +8,7 @@ import { Suspense } from "react";
 export const metadata = pageMetadata({
   title: "Privacy notice",
   description:
-    "What ScopeBuilt collects on the review and contact forms, how documents are stored, and how to ask for access or deletion.",
+    "What quuantora collects on the review and contact forms, how documents are stored, and how to ask for access or deletion.",
   path: "/privacy",
 });
 

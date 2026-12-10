@@ -1,6 +1,6 @@
 import { ContactForm } from "@/components/contact/contact-form";
 import { TextLink } from "@/components/ui/text-link";
-import { contactEmail } from "@/config/site";
+import { contactEmail, officialEmail } from "@/config/site";
 import { pageMetadata } from "@/lib/metadata";
 import { contactPersistenceMode } from "@/lib/server/contact-store";
 import { connection } from "next/server";
@@ -9,15 +9,11 @@ import { Suspense } from "react";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Send ScopeBuilt a general enquiry, a quote-review question, a budget-tracking question, or a note about support or partnerships.",
+    `Send ${officialEmail} a general enquiry, a quote-review question, a budget-tracking question, or a note about support or partnerships.`,
   path: "/contact",
 });
 
 const expectations = [
-  {
-    title: "We read the message you saved",
-    text: "You receive a reference only after the enquiry is stored. If the save fails, the form keeps what you typed.",
-  },
   {
     title: "A reply uses the email you entered",
     text: "That reply is written to you directly. This page does not set a response time.",
@@ -54,12 +50,19 @@ export default function ContactPage() {
 
 async function ContactIntro() {
   await connection();
-  const email = contactEmail();
+  const email = contactEmail() ?? officialEmail;
+  const steps = [
+    {
+      title: `Your message is for ${email}`,
+      text: "You receive a reference only after the enquiry is stored. If the save fails, the form keeps what you typed.",
+    },
+    ...expectations,
+  ];
   return (
     <div className="mt-10">
       <h2 className="text-2xl">What happens next</h2>
       <ol className="m-0 mt-4 list-none p-0">
-        {expectations.map((item, index) => (
+        {steps.map((item, index) => (
           <li key={item.title} className="border-t border-[var(--border)] py-4">
             <p className="meta m-0">{String(index + 1).padStart(2, "0")}</p>
             <p className="m-0 mt-2 font-display text-xl tracking-tight">{item.title}</p>
@@ -88,7 +91,7 @@ async function ContactGate() {
   const canSave = contactPersistenceMode() === "file";
   return (
     <>
-      <ContactForm canSave={canSave} />
+      <ContactForm canSave={canSave} destination={contactEmail() ?? officialEmail} />
       <noscript>
         <p className="mt-4">Sending the form needs JavaScript.</p>
       </noscript>

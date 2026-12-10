@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "ScopeBuilt is a construction intelligence platform for homeowners, combining document analysis with a quantity surveyor’s review.",
+    `${site.name} is a construction intelligence platform for homeowners, combining document analysis with a quantity surveyor’s review.`,
   path: "/about",
 });
 

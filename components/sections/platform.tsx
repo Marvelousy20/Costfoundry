@@ -1,4 +1,5 @@
 import { Section } from "@/components/ui/section";
+import { site } from "@/config/site";
 
 const points = [
   {
@@ -31,7 +32,7 @@ export function Platform() {
       <div className="grid items-start gap-10 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <p className="m-0 text-[1.08rem]">
-            ScopeBuilt is built for homeowners who need a construction budget they can question. Software organises the documents. A quantity surveyor remains responsible for the report.
+            {site.name} is built for homeowners who need a construction budget they can question. Software organises the documents. A quantity surveyor remains responsible for the report.
           </p>
           <p className="mt-4 text-[var(--muted)]">
             Artificial intelligence does not replace that review. This website does not publish an automatic estimate, and files you upload are not sent to an AI model.
